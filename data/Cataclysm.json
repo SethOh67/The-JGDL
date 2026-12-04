@@ -8,17 +8,5 @@
     "percentToQualify": "100",
     "password": "666777",
     "records": [
-        {
-            "user": "belly",
-            "link": "https://www.youtube.com/watch?v=MgJeijBGKHU",
-            "percent": 100,
-            "hz": 60
-        },
-        {
-            "user": "triplej",
-            "link": "https://www.youtube.com/watch?v=MgJeijBGKHU",
-            "percent": 100,
-            "hz": 144
-        }
     ]
 }
