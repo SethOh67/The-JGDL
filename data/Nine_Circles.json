@@ -1,4 +1,4 @@
-
+{
     "id": 4284013,
     "name": "Nine Circles",
     "author": "Zobros",
@@ -8,10 +8,11 @@
     "percentToQualify": "100",
     "password": "121214",
     "records": [
-      {
+        {
           "user": "Tripps",
           "link": "https://www.youtube.com/watch?v=tH4jnaSvSfg",
           "percent": 100,
           "hz": 280
-      }
+        }
     ]
+}
