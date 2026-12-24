@@ -1,0 +1,18 @@
+{
+    "id": 77239599,
+    "name": "Theory of Everything 2",
+    "author": "RobTop",
+    "creators": ["RobTop"],
+    "verifier": "GDTripps",
+    "verification": "https://www.youtube.com/watch?v=qghKzmODnhg",
+    "percentToQualify": "100",
+    "password": "None",
+    "records": [
+        {
+          "user": "SethOh",
+          "link": "https://www.youtube.com/watch?v=qghKzmODnhg",
+          "percent": 100,
+          "hz": 60
+        }
+    ]
+}
