@@ -1,4 +1,4 @@
-
+{
     "id": 2997354,
     "name": "Decode",
     "author": "Rek3dge",
@@ -7,6 +7,7 @@
     "verification": "https://www.youtube.com/watch?v=IRTQZZ502J0&list=RDIRTQZZ502J0&start_radio=1",
     "percentToQualify": "100",
     "password": "None",
+    "points": 100,
     "records": [
     ]
 }
