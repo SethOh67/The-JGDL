@@ -1,0 +1,19 @@
+{
+    "id": 77239587,
+    "name": "Electrodynamix",
+    "author": "RobTop",
+    "creators": ["RobTop"],
+    "verifier": "GDTripps",
+    "verification": "https://www.youtube.com/watch?v=bXH5zDZtb-Y",
+    "percentToQualify": "100",
+    "password": "None",
+    "points": 100,
+    "records": [
+        {
+          "user": "SethOh",
+          "link": "https://www.youtube.com/watch?v=bXH5zDZtb-Y",
+          "percent": 100,
+          "hz": 60
+        }
+    ]
+}
