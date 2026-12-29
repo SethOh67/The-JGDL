@@ -8,6 +8,10 @@
     "percentToQualify": "100",
     "password": "None",
     "points": 100,
-    "records": [
+    "records": [          
+        "user": "SethOh",
+        "link": "https://www.youtube.com/watch?v=LNBmGiFL6dA",
+        "percent": 100,
+        "hz": 60
     ]
 }
