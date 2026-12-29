@@ -9,5 +9,11 @@
     "password": "None",
     "points": 100,
     "records": [
+        {
+            "user": "GDTripps",
+            "link": "https://www.youtube.com/watch?v=7WuMfSElQIA",
+            "percent": 100,
+            "hz": 180
+        }
     ]
 }
